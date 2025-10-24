@@ -1,0 +1,9 @@
+SpeechRecognition
+sounddevice
+soundfile
+pyttsx3
+win10toast
+pystray
+pillow
+numpy
+tk

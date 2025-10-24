@@ -1,0 +1,32 @@
+[
+  {
+    "Time": "3:45 am",
+    "Task": "Tahjjud namaz",
+    "Status": "Completed"
+  },
+  {
+    "Time": "5:15 am",
+    "Task": "Fajr namaz",
+    "Status": "Completed"
+  },
+  {
+    "Time": "9 00 am",
+    "Task": "Drink water",
+    "Status": "Completed"
+  },
+  {
+    "Time": "900 am",
+    "Task": "Complete drink water",
+    "Status": "Pending"
+  },
+  {
+    "Time": "03:35 PM",
+    "Task": "Plan tomorrow",
+    "Status": "Pending"
+  },
+  {
+    "Time": "7p 7 a",
+    "Task": "Get task drink water",
+    "Status": "Pending"
+  }
+]
